@@ -56,7 +56,7 @@
 ## Artefatos de Desenvolvimento
  * [Documento de Visão](#)
  * [Documento de Arquitetura](#)
- * [Especificação de Casos de Uso](#)
+ * [Especificação de Casos de Uso](https://github.com/natons/SmarTy-Sensors-WebService/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso)
  * [Diagrama de Caso de Uso](#)
  * [Diagrama de Classes](#)
  * [Protótipos](#)
