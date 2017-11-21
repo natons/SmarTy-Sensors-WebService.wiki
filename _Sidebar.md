@@ -11,7 +11,7 @@
  * [Como usar o Docker](#)
  * [Links e Comandos Úteis](#)
  * [Padrões de Projeto](#)
- * [Mapa mental](https://www.mindmeister.com/994810520)
+ * [Mapa mental](https://mm.tt/994810520?t=GQclReG4JS)
 
 ## Release 01
  * [Product Backlog](#)
