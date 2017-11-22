@@ -16,7 +16,7 @@
 ## Release 01
  * [Product Backlog](#)
  * [Priorização das Histórias](#) 
- * [Sistema de Pontuação](#)
+ * [Sistema de Pontuação](https://github.com/natons/SmarTy-Sensors-WebService/wiki/Sistema-de-Pontua%C3%A7%C3%A3o)
 
 ## Sprint 01
  * [Planejamento](#)
